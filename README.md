@@ -48,7 +48,7 @@ I create and maintain advanced Java projects.
 ### 📞 Contact Me
 * **Discord:**  `cooki69`
 
-* **Project:**  [EclipseMC](mc-eclipse.com)
+* **Project:**  [EclipseMC](https://mc-eclipse.com)
 
 ---
 
